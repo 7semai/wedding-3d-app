@@ -1,10 +1,8 @@
 import { Canvas } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
-import React from 'react'
 
 import { Ground } from './components/Ground'
 import { Table } from './components/Table'
-import { Flower } from './components/Flower'
 import { Chair } from './components/Chair'
 import { Tree } from './components/Tree'
 import { Wall } from './components/Wall'
